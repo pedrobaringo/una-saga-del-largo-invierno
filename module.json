@@ -15,9 +15,6 @@
       "flags": {}
     }
   ],
-  "flags": {
-    "canUpload": true
-  },
   "packs": [
     {
       "name": "personajes",
