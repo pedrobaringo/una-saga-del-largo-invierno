@@ -1,15 +1,8 @@
-2026/03/16-22:21:49.442616 7fb9e27bf700 Recovering log #12
-2026/03/16-22:21:49.448046 7fb9e27bf700 Delete type=3 #10
-2026/03/16-22:21:49.448082 7fb9e27bf700 Delete type=0 #12
-2026/03/16-23:40:46.762530 7fb4c3fff700 Level-0 table #17: started
-2026/03/16-23:40:46.772244 7fb4c3fff700 Level-0 table #17: 182768 bytes OK
-2026/03/16-23:40:46.774598 7fb4c3fff700 Delete type=0 #15
-2026/03/16-23:40:46.788447 7fb4c3fff700 Manual compaction at level-0 from '!folders!WvFoOCBJVtnqHReh' @ 72057594037927935 : 1 .. '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 0 : 0; will stop at (end)
-2026/03/16-23:40:46.788820 7fb4c3fff700 Manual compaction at level-1 from '!folders!WvFoOCBJVtnqHReh' @ 72057594037927935 : 1 .. '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 0 : 0; will stop at '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 279 : 0
-2026/03/16-23:40:46.788826 7fb4c3fff700 Compacting 1@1 + 1@2 files
-2026/03/16-23:40:46.814473 7fb4c3fff700 Generated table #18@1: 276 keys, 160915 bytes
-2026/03/16-23:40:46.814492 7fb4c3fff700 Compacted 1@1 + 1@2 files => 160915 bytes
-2026/03/16-23:40:46.815870 7fb4c3fff700 compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/03/16-23:40:46.815954 7fb4c3fff700 Delete type=2 #17
-2026/03/16-23:40:46.816053 7fb4c3fff700 Delete type=2 #13
-2026/03/16-23:40:46.826144 7fb4c3fff700 Manual compaction at level-1 from '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 279 : 0 .. '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 0 : 0; will stop at (end)
+2026/05/16-15:02:56.447019 7f3e8bfff700 Recovering log #166
+2026/05/16-15:02:56.452241 7f3e8bfff700 Delete type=0 #166
+2026/05/16-15:02:56.452266 7f3e8bfff700 Delete type=3 #164
+2026/05/16-15:05:57.143544 7f3e8acda700 Level-0 table #171: started
+2026/05/16-15:05:57.143559 7f3e8acda700 Level-0 table #171: 0 bytes OK
+2026/05/16-15:05:57.146399 7f3e8acda700 Delete type=0 #169
+2026/05/16-15:05:57.149023 7f3e8acda700 Manual compaction at level-0 from '!folders!WvFoOCBJVtnqHReh' @ 72057594037927935 : 1 .. '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 0 : 0; will stop at (end)
+2026/05/16-15:05:57.150905 7f3e8acda700 Manual compaction at level-1 from '!folders!WvFoOCBJVtnqHReh' @ 72057594037927935 : 1 .. '!scenes.tiles!y9GpvmqnqkyGO3Y7.wmEbLWyC9M1RnBR5' @ 0 : 0; will stop at (end)
